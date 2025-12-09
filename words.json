@@ -1,0 +1,8 @@
+[
+    { "word": "javascript", "hint": "Language used to build websites" },
+    { "word": "browser", "hint": "Loads and displays web pages" },
+    { "word": "computer", "hint": "Electronic device that runs programs" },
+    { "word": "keyboard", "hint": "Used to type characters" },
+    { "word": "function", "hint": "Reusable block of code" },
+    { "word": "variable", "hint": "Container for storing values" }
+]

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hangman Game – COMP2132</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1 class="title">Hangman Game</h1>
+        <p class="subtitle">Guess the word before the hangman is complete!</p>
+    </header>
+
+    <main class="game-container fade-in">
+        <img id="hangman-img" src="images/hangman0.png" class="hangman-img">
+
+        <h3>Hint: <span id="hint"></span></h3>
+
+        <div id="word" class="word-box"></div>
+
+        <div id="letters" class="letters-container"></div>
+
+        <div id="result" class="result-box hidden">
+            <h2 id="message"></h2>
+            <button class="play-again-btn" onclick="startGame()">Play Again</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        COMP2132 Project – Harmanjot Kaur
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
+
